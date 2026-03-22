@@ -1,4 +1,5 @@
 # 🏦 FinSight RAG — AI-Powered Financial Document Intelligence
+> **Endee Fork:** https://github.com/pavankalyanperla/endee
 
 > **Retrieval-Augmented Generation (RAG) + Semantic Search + Agentic AI for Banking & Finance**
 > Built on [Endee](https://github.com/endee-io/endee) — a high-performance open-source vector database
