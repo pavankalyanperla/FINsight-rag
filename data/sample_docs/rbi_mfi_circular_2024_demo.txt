@@ -1,0 +1,88 @@
+RESERVE BANK OF INDIA
+DEPARTMENT OF REGULATION
+CENTRAL OFFICE, MUMBAI
+
+NOTE: This is a SYNTHETIC document created purely for demonstration purposes.
+It is NOT an actual RBI circular.
+
+CIRCULAR REF: RBI/2024-25/001-DEMO
+Date: April 1, 2024
+
+To,
+All Scheduled Commercial Banks
+All Small Finance Banks
+All Payment Banks
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SUBJECT: Revised Guidelines on Microfinance Lending — Borrower Protection
+and Credit Discipline Framework
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. BACKGROUND
+
+The Reserve Bank of India (RBI) has been closely monitoring the microfinance (MFI) sector, which has witnessed rapid growth over the past three years. Total MFI lending by banks, NBFCs, and MFI-NBFCs has grown from INR 2,60,000 crore in March 2021 to approximately INR 4,80,000 crore in March 2024. While this growth reflects improved financial inclusion, concerns have emerged around:
+
+(a) Overleveraging of borrowers with multiple active loans
+(b) Aggressive lending practices and inadequate credit assessment
+(c) Rising portfolio at risk (PAR 30) metrics across the sector
+(d) Geographic concentration of stress in specific states
+
+2. APPLICABILITY
+
+These guidelines apply to all regulated entities (REs) that extend microfinance loans, defined as collateral-free loans up to INR 3 lakh extended to households with annual income not exceeding INR 3 lakh for rural borrowers and INR 4 lakh for urban/semi-urban borrowers.
+
+3. REVISED HOUSEHOLD INCOME AND INDEBTEDNESS ASSESSMENT
+
+3.1 All REs shall mandatorily verify the household income of the borrower before loan sanction. The income assessment methodology shall be documented and approved by the Board.
+
+3.2 Effective October 1, 2024, no RE shall lend to a microfinance borrower if the total EMI obligation (across all lenders) exceeds 50% of the assessed household monthly income. This replaces the earlier threshold of 60%.
+
+3.3 REs shall obtain a credit bureau report from at least two approved credit information companies before sanctioning any microfinance loan. The bureau data shall be used to assess:
+   (a) Number of active microfinance loans
+   (b) Total outstanding MFI debt
+   (c) Repayment history across lenders
+
+4. BORROWER PROTECTION MEASURES
+
+4.1 Prepayment: Borrowers shall have the right to prepay any microfinance loan at any time without penalty. No prepayment charges shall be levied by any RE on microfinance loans.
+
+4.2 Interest Rate Transparency: All REs shall display the Annual Percentage Rate (APR) prominently on all loan documents and communication material. The APR shall include all fees, charges, and interest costs.
+
+4.3 Cooling-off Period: A cooling-off period of 3 days shall be provided to borrowers from the date of loan disbursement, during which the borrower may return the loan without any charges.
+
+4.4 Grievance Redressal: Each RE shall designate a nodal officer for microfinance grievance redressal. Contact details of the nodal officer shall be provided to each borrower in the local language.
+
+5. CREDIT CONCENTRATION NORMS
+
+5.1 No RE shall have more than 25% of its total microfinance portfolio concentrated in a single state. REs currently exceeding this threshold shall submit a plan to achieve compliance within 18 months.
+
+5.2 District-level concentration shall also be monitored. No district shall account for more than 5% of the total microfinance portfolio of any RE.
+
+6. PROVISIONING NORMS
+
+6.1 For microfinance loans classified as Sub-Standard (PAR 30-90 days), the minimum provisioning requirement is revised upward to 15% of outstanding principal (from 10%).
+
+6.2 For loans classified as Doubtful (PAR > 90 days), the provisioning requirement remains at 100% for unsecured exposures.
+
+6.3 REs with microfinance PAR 30 exceeding 5% shall be required to maintain an additional countercyclical provision buffer of 2% of their total microfinance outstanding.
+
+7. REPORTING REQUIREMENTS
+
+7.1 All REs shall submit a monthly MFI return (FORM MFI-R1) to the RBI's Department of Regulation by the 15th of the following month. The return shall include state-wise and district-wise portfolio data, PAR metrics, and disbursement data.
+
+7.2 Annual Board review: The Board of Directors of each RE shall conduct an annual review of the microfinance business, covering risk management practices, borrower protection compliance, and adherence to these guidelines.
+
+8. EFFECTIVE DATE
+
+These guidelines shall come into effect on October 1, 2024. REs are advised to put in place the necessary systems, processes, and controls to ensure compliance by the effective date.
+
+Please acknowledge receipt of this circular.
+
+(Signed)
+Chief General Manager
+Department of Regulation
+Reserve Bank of India
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+END OF CIRCULAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

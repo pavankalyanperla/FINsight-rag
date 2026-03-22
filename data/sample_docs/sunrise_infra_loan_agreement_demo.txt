@@ -1,0 +1,140 @@
+TERM LOAN FACILITY AGREEMENT — SYNTHETIC DEMO DOCUMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+NOTE: This document is entirely fictional and created
+solely for the purpose of demonstrating FinSight RAG.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TERM LOAN FACILITY AGREEMENT
+Dated: January 15, 2024
+
+PARTIES
+───────
+Lender:   Northern India Commercial Bank Limited ("NICB" or "Bank")
+Borrower: Sunrise Infrastructure Holdings Private Limited ("Borrower")
+
+FACILITY DETAILS
+────────────────
+Facility Type:    Secured Term Loan
+Facility Amount:  INR 850,00,00,000 (Indian Rupees Eight Hundred Fifty Crore)
+Tenor:            7 years from the date of first disbursement
+Interest Rate:    Repo Rate + 210 basis points, reset annually
+Repayment:        Quarterly installments commencing 18 months from first disbursement
+Purpose:          Construction and commissioning of 400 MW thermal power plant
+
+
+SECTION 4 — REPRESENTATIONS AND WARRANTIES
+
+4.1 Financial Condition: The Borrower represents that as of the date of this Agreement,
+its Debt-to-Equity ratio does not exceed 2.5:1 and its Debt Service Coverage Ratio (DSCR)
+is not less than 1.20 times on a trailing twelve-month basis.
+
+4.2 No Material Adverse Change: The Borrower represents and warrants that since the date
+of its most recent audited financial statements, there has been no Material Adverse Change
+in the financial condition, business, operations, assets, or prospects of the Borrower.
+
+4.3 No Litigation: There is no pending or threatened litigation, arbitration, or
+administrative proceeding that could result in a judgment materially adversely affecting
+the ability of the Borrower to perform its obligations under this Agreement.
+
+
+SECTION 6 — FINANCIAL COVENANTS
+
+The Borrower undertakes to maintain, tested semi-annually on June 30 and December 31 of
+each year, the following financial covenants:
+
+6.1 Debt Service Coverage Ratio (DSCR): Minimum DSCR of 1.20 times on a trailing
+twelve-month basis. DSCR is defined as (EBITDA – Taxes – Capex) / (Principal + Interest
+due in the period).
+
+6.2 Debt-to-Equity Ratio: The total financial debt of the Borrower, on a consolidated
+basis, shall not exceed 3.0 times its total net worth at any point during the tenor of
+the Facility.
+
+6.3 Interest Coverage Ratio: EBIT / Interest Expense shall be maintained at no less
+than 1.75 times at all times.
+
+6.4 Minimum Net Worth: The Borrower shall maintain a minimum consolidated net worth of
+INR 400 crore throughout the tenor of this Agreement.
+
+SECTION 7 — EVENTS OF DEFAULT
+
+The occurrence of any of the following events shall constitute an Event of Default:
+
+7.1 Payment Default: Failure by the Borrower to pay any amount due under this Agreement
+within 5 business days of the due date.
+
+7.2 Financial Covenant Breach: Breach of any financial covenant set out in Section 6
+that is not remedied within 30 days of the Bank providing written notice to the Borrower.
+
+7.3 Cross-Default: Any default, event of default, or acceleration event occurring under
+any other Financial Indebtedness of the Borrower or any Material Subsidiary in an
+aggregate amount exceeding INR 25 crore, whether or not such default is waived by the
+relevant creditor. This cross-default provision applies to all subsidiaries with assets
+exceeding INR 50 crore.
+
+7.4 Material Adverse Change: The occurrence of any event, circumstance, or change that
+the Bank, acting reasonably, determines constitutes a Material Adverse Change in the
+financial condition, operations, or prospects of the Borrower, including but not limited to:
+  (a) loss of key operating licenses or regulatory approvals;
+  (b) prolonged shutdown of the project for more than 45 consecutive days;
+  (c) reduction in the credit rating of the Borrower below investment grade.
+
+7.5 Change of Control: Any person or group of persons acting in concert acquiring control
+(directly or indirectly) of more than 51% of the voting share capital of the Borrower
+without the prior written consent of the Bank.
+
+7.6 Insolvency Events: (a) Filing of insolvency petition under IBC 2016; (b) appointment
+of a resolution professional, liquidator, or administrator; (c) attachment of assets
+exceeding INR 20 crore in aggregate.
+
+SECTION 8 — ACCELERATION
+
+8.1 Upon the occurrence of an Event of Default, the Bank may, in its sole discretion,
+by written notice to the Borrower:
+  (a) Cancel the undrawn portion of the Facility;
+  (b) Declare all outstanding amounts under this Agreement immediately due and payable;
+  (c) Enforce any security created under the Security Documents.
+
+8.2 In the event of an Event of Default under Section 7.1 (Payment Default), the Bank
+may exercise its acceleration rights immediately without any cure period.
+
+8.3 Interest Rate Step-Up: Upon occurrence of an Event of Default, interest shall accrue
+at the Default Rate, being the contracted rate plus 200 basis points per annum, from the
+date of the Event of Default until all amounts are repaid.
+
+SECTION 9 — SECURITY
+
+9.1 The Borrower shall create, prior to first disbursement, the following security:
+  (a) First ranking hypothecation over all movable assets of the Project
+  (b) First ranking mortgage over the project land (44 acres)
+  (c) Assignment of project contracts, insurance policies, and receivables
+  (d) Pledge of 51% of the equity shares held by the promoters in the Borrower
+  (e) Personal guarantee of the Chairman and Managing Director (limited to INR 250 crore)
+
+9.2 Negative Pledge: The Borrower undertakes not to create, or permit to subsist, any
+Encumbrance over any of its present or future assets, revenues, or receivables without
+the prior written consent of the Bank, except for Permitted Encumbrances as defined herein.
+
+SECTION 11 — PREPAYMENT
+
+11.1 Voluntary Prepayment: The Borrower may prepay all or part of the outstanding principal
+(minimum INR 50 crore or multiples thereof) with 30 days' prior written notice to the Bank.
+
+11.2 Prepayment Premium: A prepayment premium of 1% per annum on the amount prepaid
+shall be payable if prepayment occurs within the first 3 years of the first disbursement.
+No prepayment premium shall be charged after 3 years.
+
+11.3 Mandatory Prepayment: The Borrower shall apply any insurance proceeds exceeding
+INR 10 crore (not applied to reinstatement) toward mandatory prepayment of the outstanding
+principal.
+
+SECTION 14 — GOVERNING LAW AND JURISDICTION
+
+This Agreement shall be governed by and construed in accordance with the laws of India.
+All disputes arising out of or in connection with this Agreement shall be referred to
+arbitration under the Arbitration and Conciliation Act, 1996, with the seat of arbitration
+in Mumbai.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+END OF LOAN AGREEMENT — SYNTHETIC DOCUMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

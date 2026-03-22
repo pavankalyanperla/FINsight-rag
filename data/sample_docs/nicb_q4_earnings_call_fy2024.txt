@@ -1,0 +1,56 @@
+NORTHERN INDIA COMMERCIAL BANK LIMITED
+Q4 FY2024 EARNINGS CALL TRANSCRIPT
+Date: April 22, 2024
+
+NOTE: This is a synthetic document created purely for demonstration purposes.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARTICIPANTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Management:
+- Rajesh Kumar Sharma, Managing Director & CEO
+- Priya Mehta, Chief Financial Officer
+- Vikram Singh, Chief Risk Officer
+
+Analysts:
+- Ananya Gupta (Kotak Institutional Equities)
+- Arjun Patel (Macquarie Capital)
+- Neha Joshi (CLSA India)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MANAGEMENT COMMENTARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+RAJESH KUMAR SHARMA (CEO): Good evening, everyone. Thank you for joining us. I am pleased to report that Q4 FY2024 has been our strongest quarter in five years. We delivered a PAT of INR 1,312 crore, up 28% year-on-year. Our NIM expanded by 12 basis points sequentially to 3.68%, and our GNPA ratio touched a five-year low of 2.41%.
+
+The retail segment was the star performer this quarter — home loans, auto loans, and personal loans collectively grew 26% year-on-year. Our MSME business also gained momentum with 31% growth in the small ticket MSME segment (below INR 1 crore).
+
+PRIYA MEHTA (CFO): Our cost of funds was well-managed at 5.12%, an increase of only 8 basis points despite rising deposit rates. The CASA ratio stood at 43.8%, the highest in three years, which has helped us manage funding costs. We raised INR 12,400 crore in fresh deposits during Q4, with term deposit rates held competitive at 7.0–7.5% for one to two-year tenors.
+
+We are particularly pleased with the credit cost trajectory — credit cost for Q4 was just 68 basis points, the lowest in 12 quarters. This was driven by improved recoveries from the corporate NPA pool and lower fresh slippages in the retail segment.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q&A SESSION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANANYA GUPTA: Thank you for the detailed commentary. My first question is on the microfinance book — we've seen sector-wide stress building up in MFI portfolios across the industry. What's your portfolio at risk and what steps are you taking?
+
+VIKRAM SINGH (CRO): Very valid question, Ananya. Our microfinance book stands at INR 46,800 crore. We have seen some elevated stress in certain geographies, particularly in Uttar Pradesh and Bihar, where we've observed overleveraging among borrowers. Our PAR 30 in MFI is currently at 4.2%, which is elevated compared to our historical levels of 2.0-2.5%. We have proactively increased provisions to 18% of the outstanding MFI book, creating an additional INR 1,200 crore provision buffer. We have also tightened fresh disbursement norms — we've stopped lending to borrowers with more than three active loans and imposed a hard cap of INR 1.5 lakh per borrower. We expect the stress to peak in Q1 FY25 and gradually normalise by Q3.
+
+ARJUN PATEL: My question is on the large corporate book. You have significant exposure to the infrastructure sector. Post the recent developments with certain infrastructure conglomerates, what is your watch-list position?
+
+RAJESH KUMAR SHARMA: Arjun, I appreciate you raising that. Let me be direct — we do have INR 28,000 crore of exposure to the infrastructure sector. Of this, INR 4,200 crore is in our internal watch-list, primarily in two accounts in the thermal power segment. We have 85% provision cover on these two accounts. The remaining INR 23,800 crore of infrastructure exposure is in standard category accounts with comfortable debt service coverage ratios of above 1.2x. We are monitoring closely and do not expect any material slippages from this segment in FY25.
+
+NEHA JOSHI: On capital allocation — given that you're well above the minimum CAR, will you consider special dividends or buybacks? And what's your risk-weighted asset (RWA) growth guidance?
+
+PRIYA MEHTA: We are committed to a balanced approach on capital. The dividend payout ratio for FY24 is 22%, and we have declared a final dividend of INR 8 per share. On buybacks — the board has not approved any buyback program currently. We see better use of capital in organic growth, particularly in the MSME and affordable housing segments where risk-adjusted returns are attractive. RWA growth is expected to be in line with loan book growth at 18-20% for FY25.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CLOSING REMARKS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+RAJESH KUMAR SHARMA: To summarise — we are entering FY2025 with strong momentum. Our balance sheet is healthy, asset quality is on a declining trend, and our digital investments are beginning to yield results. We are confident of delivering RoA of 0.85% and RoE above 17% in FY2025. Thank you all for your time and continued support.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+END OF TRANSCRIPT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
