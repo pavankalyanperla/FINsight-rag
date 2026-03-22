@@ -342,6 +342,7 @@ python tests/test_ingestion.py
 ```
 
 ---
+<img width="1913" height="926" alt="image" src="https://github.com/user-attachments/assets/985aa008-74b7-4320-9b4a-574cfca0175b" />
 
 ## 🌐 Supported Document Types
 
